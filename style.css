@@ -1,0 +1,100 @@
+@font-face {
+  font-family: "Overpass";
+  /* %5B and %5D are the square brackets in the kit's file name. */
+  src: url("fonts/Overpass%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  /* 72px keeps the logo below the mode button on short screens. */
+  padding: 72px 16px;
+  background: var(--ss-bg);
+  color: var(--ss-text);
+  font: 400 16px/1.5 var(--ss-font-sans);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 24px;
+}
+
+h1 img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.mission {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.status {
+  margin: 12px 0 0;
+  color: var(--ss-muted);
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--ss-brand);
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--ss-surface);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--ss-brand);
+  outline-offset: 2px;
+}
+
+.theme-toggle svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* These rules match the selectors in side-street.css, so the logo and icon change with the colors. */
+.dark-only {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .light-only {
+    display: none;
+  }
+
+  :root:not([data-theme="light"]) .dark-only {
+    display: block;
+  }
+}
+
+[data-theme="dark"] .light-only {
+  display: none;
+}
+
+[data-theme="dark"] .dark-only {
+  display: block;
+}
