@@ -1,0 +1,45 @@
+@font-face {
+  font-family: "Overpass";
+  /* %5B and %5D are the square brackets in the kit's file name. */
+  src: url("fonts/Overpass%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 24px 16px;
+  background: var(--ss-bg);
+  color: var(--ss-text);
+  font: 400 16px/1.5 var(--ss-font-sans);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 24px;
+}
+
+h1 img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.mission {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.status {
+  margin: 12px 0 0;
+  color: var(--ss-muted);
+}
