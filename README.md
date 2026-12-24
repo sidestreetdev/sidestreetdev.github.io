@@ -2,7 +2,13 @@
 
 This repository holds the home page for Side Street. The page is a placeholder for now.
 
-The page is plain HTML and CSS. There is no build step.
+The page is plain HTML and CSS, with one small script for the light and dark mode button. There is no build step.
+
+## Light and dark mode
+
+On the first visit, the page follows the color mode of your system. The button in the top right corner changes the mode. The browser saves your choice in `localStorage` under the key `side-street-theme`. To follow the system again, delete that key.
+
+If JavaScript is off, the page hides the button and follows the system.
 
 ## Look at the page locally
 
@@ -12,7 +18,7 @@ Start a web server from the root of a clone of this repository. This command nee
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000> in a browser. Change the color mode of your system to see light mode and dark mode.
+Then open <http://localhost:8000> in a browser. Use the button in the top right corner to see light mode and dark mode.
 
 ## Publish a change
 
