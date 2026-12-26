@@ -1,6 +1,6 @@
 # sidestreetdev.github.io
 
-This repository holds the home page for Side Street. The page is a placeholder for now.
+This repository holds the home page for Side Street. The page lists the public Side Street projects in a table. Each row has a link and one sentence about the project.
 
 The page is plain HTML and CSS, with one small script for the light and dark mode button. There is no build step.
 
@@ -19,6 +19,10 @@ python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000> in a browser. Use the button in the top right corner to see light mode and dark mode.
+
+## Change the project list
+
+To add, change, or remove a project, follow the [add-project skill](.agents/skills/add-project/SKILL.md). A person or an agent can use it.
 
 ## Publish a change
 

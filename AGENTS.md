@@ -1,5 +1,7 @@
 # Agent instructions
 
+To add, change, or remove a project on the home page, follow `.agents/skills/add-project/SKILL.md`.
+
 ## Pull requests
 
 - Write the PR title as a [Conventional Commit](https://www.conventionalcommits.org), for example
