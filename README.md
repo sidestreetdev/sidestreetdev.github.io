@@ -26,7 +26,7 @@ To add, change, or remove a project, follow the [add-project skill](.agents/skil
 
 ## Publish a change
 
-After GitHub Pages is on for this repository, each change on the `main` branch goes live at <https://sidestreetdev.github.io/>.
+After GitHub Pages is on for this repository, each change on the `main` branch goes live at <https://sidestreet.dev/>.
 
 ## Brand files
 
