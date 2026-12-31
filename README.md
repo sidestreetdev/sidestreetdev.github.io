@@ -1,6 +1,6 @@
 # sidestreetdev.github.io
 
-This repository holds the home page for Side Street. The page lists the public Side Street projects in a table. Each row has a link and one sentence about the project.
+This repository holds the home page for Side Street. The page lists the public Side Street projects in a table. Each row has a link to the repository and one sentence about the project. If the project has a live app, the row also links to the app.
 
 The page is plain HTML and CSS, with one small script for the light and dark mode button. There is no build step.
 

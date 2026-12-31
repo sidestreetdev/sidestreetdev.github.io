@@ -9,7 +9,8 @@ description: >-
 # Add a project to the home page
 
 The home page lists the public repositories of the `sidestreetdev` organization in one table, in `index.html`.
-Each project has one row: an optional icon, a name with a link, and one sentence.
+Each project has one row: an optional icon, a name that links to the repository, one sentence, and an optional link to
+the live app.
 
 ## Steps
 
@@ -23,8 +24,9 @@ Each project has one row: an optional icon, a name with a link, and one sentence
    Do not list `sidestreetdev.github.io`, because it is this site. Do not list `.github`, because it holds only
    GitHub defaults.
 
-2. Choose the link. If the project has a live UI that anyone can open, link to the UI. If not, link to the repository.
-   A UI that runs only on `localhost` is not live. Open the link to make sure that it works.
+2. Choose the links. The name always links to the repository. If the project has a live UI, add a second link to it
+   after the description. A UI that runs only on `localhost` is not live. Open each link to make sure that it works.
+   If only some accounts can use the UI, write `(approved accounts only)` after the link.
 
 3. Write the description. Read the README of the project first.
    - Write one sentence that starts with a verb and ends with a period.
@@ -43,11 +45,17 @@ Each project has one row: an optional icon, a name with a link, and one sentence
    <tr>
      <th scope="row">
        <img class="icon" src="assets/projects/<repo>.svg" width="24" height="24" alt="">
-       <a href="<link>"><repo></a>
+       <a href="https://github.com/sidestreetdev/<repo>"><repo></a>
      </th>
-     <td><description></td>
+     <td>
+       <description>
+       <a href="<live UI>">Open <repo></a> (approved accounts only)
+     </td>
    </tr>
    ```
+
+   If the project has no live UI, leave out the `Open <repo>` line. If anyone can use the UI, leave out the words in
+   parentheses.
 
    The `alt` is empty because the name is next to the icon.
 
