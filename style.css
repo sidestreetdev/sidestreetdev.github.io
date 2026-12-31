@@ -70,6 +70,7 @@ h1 img {
 .projects a {
   color: var(--ss-brand);
   text-underline-offset: 3px;
+  white-space: nowrap;
 }
 
 .projects a:focus-visible {
